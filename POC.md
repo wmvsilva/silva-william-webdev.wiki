@@ -4,6 +4,8 @@
 
 ![](http://i.imgur.com/KHIUDaz.png)
 
+**Update (8/8/17):** In response to https://piazza.com/class/j2963bd8jpz51j?cid=901, I will say that my original design at https://github.com/wmvsilva/silva-william-webdev/wiki/Design contains all my domain objects along with their attributes.
+
 ## Search Page
 
 https://silva-william-webdev.herokuapp.com/project_poc/index.html#!/
