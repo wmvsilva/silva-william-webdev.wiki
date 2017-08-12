@@ -1,0 +1,49 @@
+# Project Prototype
+
+## Description of Prototype
+
+Welcome to the **rough** prototype for the Movie Index. Currently, functionality for anonymous users is limited and the application expects all users to be logged in. Additionally, there is no security, styling is limited, and some features will be expanded.
+
+A user is capable of registering and logging in. Once logged in, a user sees their profile. At their profile, a user is capable of modifying their profile fields such as email, first name, and last name. On their profile, a user sees the following:
+
+- Who the user is following
+- Who is following the user
+- Products purchased by the user
+- Products that the user is selling
+- Movies that the user has liked
+- Reviews that the user has posted
+
+### Movie Search
+
+A user is capable of searching for movies by clicking "Search for Movies". They then enter a search page where they can enter a search term for a movie title. After searching, a list of movies will appear and the user can click on the movie title to navigate to a details page.
+
+At the details page, movie information is displayed including the movie title, tagline, poster, overview, release date, cast, and any trailers. Here, the user can click "Like Movie" or "Un-like" movie to like the movie or un-like it if they have already liked it. At the bottom of the page, users can write reviews saying if they recommend the movie or not as well as some text. All reviews for the movie are shown on this page. Additionally, all products being sold for the movie by other users are on this page. A user can click "Buy" on a product to purchase the product. If the product has already been bought, it will show up as "Purchased". Note that the system of buying products will be expanded to be more useful.
+
+### User Search
+
+At the profile page, users can click on "Search for Users" to search for users. This brings up the user search page. Users can enter in a search term to search for users by username. A list of users will appear and by clicking on a user's name, you can see the user's profile page. At a user's profile page, you can see who the user is following, who is following the user, what movies they have liked, and a list of their reviews. At this page,  you can also click "Follow user" to follow this user.
+
+### Sell Mode
+
+At the profile page, users can click on "Enter Sell Mode" to go to the Sell home page. At this page, they can see a list of products they have for sale and they can delete them. Users can list a product to be sold by clicking on "Sell a product". They will then be asked "What movie do you want to sell a product for?" with a search bar. They can search for a movie title and select a movie from the list that appears. After doing so, they will be asked to enter in category, description, price, and imageUrl information. After clicking "Post product", their product will be shown on anyone who goes to look at the details page for that movie.
+
+## Login, Register, Profile URLs
+
+### Login
+
+https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/login
+
+### Register
+
+https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/register
+
+### Profile
+
+https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/user/598e4b82442fbb000451c6b5
+
+## Relations
+
+### User to user relation
+
+Users can follow other users
+
