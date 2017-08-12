@@ -45,5 +45,15 @@ https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/user/5
 
 ### User to user relation
 
-Users can follow other users
+- Users can follow other users
+  - You can login as 'alice' with password 'alice' to see that alice follows po. alice is also being followed by po and bob. If you would like to try following a user yourself, please register at https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/register and log in. Then, search for users using the "Search for Users" button on the profile page. You can search for 'alice', 'bob', or 'po' to see their profile pages. Once you are at their profile page, you can click the "Follow user" button to follow them. If you refresh their profile page, you will see your user is listed as following them. Additionally, navigate back to your profile page using the navbar header. You will see that you are listed as following that user on your profile page. Currently, only the mongo ID of that user is shown rather than the username.
 
+### User to domain object relation
+
+- Users can like a movie
+  - You can login as 'alice' with password 'alice' to see that alice likes the movies Batman and Barbie. If you want to like a movie yourself, please register/login at https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/register and log in. Then, search for a movie using the "Search for Movies" button. Search for a movie title and then click on the movie title that appears to go to the movie details page. On the movie details page, click on the "Like movie" button to like the movie. If you use the navbar to go back to the profile page, you will see that movie in your list of liked movies. You can click on the movie title in your list of liked movies to navigate to the details page for that movie.
+- Users can review a movie
+  - You can login as 'alice' with password 'alice' to see that alice has left reviews for movies. They are visible from her profile page as well as anyone who goes to the detail pages for these movies. She has left a positive review for Batman but left a negative review for The Emoji Movie.  If you want to review a movie yourself, please register/login at https://silva-william-webdev.herokuapp.com/project_prototype/index.html#!/register and log in. Then, search for a movie and go to the details page. Near the bottom of the page, you can write a review and say if you recommend it or not. Then you can click "Submit Review". It will immediately show up on the list of reviews on the details page for that movie. Additionally, if you navigate back to your profile page using the navbar header, you will see that review in your list of reviews.
+- Users can sell products for a movie
+  - 
+ 
