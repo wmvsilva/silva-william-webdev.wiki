@@ -29,3 +29,9 @@ Note: I have slighted reduced the original scope of the project as featured in t
    - An Order will have a unique ID. It is mostly defined by its relationships to users and domain objects. An Order will be associated with one Product and one Seller. An Order will also be associated with exactly one User. Based on these relationships, a Seller can email to a Standard User to manage the sale of the Product.
 
 Design created using Gliffy. Image hosted via Imgur.
+
+# Update for Final Project
+
+![Project Design](http://i.imgur.com/6DggRES.png)
+
+Description is the same except categories and genres have been removed. Additionally, there are no Order domain objects. If a Product has a buyer, it has been bought. This concept has replaced the concept of the Order.
