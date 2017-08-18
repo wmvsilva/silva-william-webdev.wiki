@@ -94,7 +94,7 @@ Use Case 3 above
 
 Go to https://silva-william-webdev.herokuapp.com/project/index.html#!/
 
-Click on 'Sign In' in the navbar. Log in as user 'admin' with password 'admin'. Click on the 'Admin' button in the navbar. Click on "View Users". Look at the top row. Fill in the 'username' and 'password' fields. Do not change the Role dropdown from 'user'. Press create. A new user has been created with the username and password that you specified.
+Click on 'Sign In' in the navbar. Log in as user 'admin' with password 'admin'. Click on the 'Admin' button in the navbar. Click on "View Users". Look at the top row. Fill in the 'username' and 'password' fields with 'abcdef' and 'abcdef' respectively. Do not change the Role dropdown from 'user'. Press create. A new user has been created with the username and password that you specified. The user has username abcdef and password abcdef.
 
 You may need to scroll to the right a bit on the table depending on your screen size.
 
@@ -120,6 +120,6 @@ Click the green 'Confirm' button. The user has been updated.
 
 Go to https://silva-william-webdev.herokuapp.com/project/index.html#!/
 
-
+Click on 'Sign In' in the navbar. Log in as user 'admin' with password 'admin'. Click on the 'Admin' button in the navbar. Click on "View Users". Find user with username 'deleteme'. Scroll to the right of the table and click the "Delete" button. The user has been deleted.
 
 
